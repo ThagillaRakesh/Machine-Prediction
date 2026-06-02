@@ -359,7 +359,7 @@ Example where the machine is predicted to operate normally.
 
 Example prediction showing heat dissipation failure.
 
-![Heat Dissipation Failure](./screenshots/predicted-head-desipation-failure-50%.png)
+![Heat Dissipation Failure](./screenshots/predicted-heat-desipation-failure-50%.png)
 
 ---
 
