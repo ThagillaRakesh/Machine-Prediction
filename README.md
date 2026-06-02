@@ -1,4 +1,3 @@
-````markdown
 # Predictive Maintenance Failure Type Classification
 
 A full-stack Machine Learning application that predicts the **type of machine failure** using industrial sensor data. The project leverages **IBM watsonx.ai AutoAI**, **Spring Boot**, and **React.js** to provide real-time predictive maintenance insights through an interactive dashboard.
@@ -549,4 +548,3 @@ Developed using:
 - Machine Learning
 
 For educational and predictive maintenance research purposes.
-````
