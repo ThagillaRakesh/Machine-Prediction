@@ -252,7 +252,7 @@ Dashboard Visualization
 ---
 
 ## 🖥️ Application Workflow
-
+![Workflow](./screenshots/workflow.png)
 ### User Input
 
 The user enters:
