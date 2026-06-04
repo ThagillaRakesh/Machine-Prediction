@@ -6,13 +6,13 @@
 }
 
 body{
-  background:#f4f6f8;
+  background:#f4f4f4;
 }
 
 /* Header */
 
 header{
-  background:#1f2937;
+  background:#161616;
   color:white;
   padding:16px;
   text-align:center;
@@ -54,7 +54,7 @@ header h1{
 .section-header{
   font-size:16px;
   font-weight:600;
-  color:#2563eb;
+  color:#0f62fe;
   margin-bottom:15px;
 }
 
@@ -96,8 +96,8 @@ header h1{
 .input-group input:focus,
 .input-group select:focus{
   outline:none;
-  border-color:#2563eb;
-  box-shadow:0 0 0 2px rgba(37,99,235,.15);
+  border-color:#0f62fe;
+  box-shadow:0 0 0 2px rgba(15,98,254,.15);
 }
 
 /* Button */
@@ -108,11 +108,15 @@ header h1{
   height:44px;
   border:none;
   border-radius:8px;
-  background:#2563eb;
+  background:#0f62fe;
   color:white;
   font-size:15px;
   font-weight:600;
   cursor:pointer;
+}
+
+.predict-btn:hover{
+  background:#0353e9;
 }
 
 .predict-btn:hover{
@@ -152,13 +156,13 @@ header h1{
 }
 
 .status-icon.healthy{
-  background:#dcfce7;
-  color:#16a34a;
+  background:#d9f0d8;
+  color:#198038;
 }
 
 .status-icon.danger{
-  background:#fee2e2;
-  color:#dc2626;
+  background:#ffd7d9;
+  color:#da1e28;
 }
 
 .progress-fill{
@@ -215,8 +219,8 @@ header h1{
 
 .recommendation-card{
   margin-top:20px;
-  background:#f8fafc;
-  border-left:4px solid #2563eb;
+  background:#f8f9fa;
+  border-left:4px solid #0f62fe;
   padding:14px;
   border-radius:8px;
 }
